@@ -14,6 +14,7 @@ import PageHeader from '@/components/ui/PageHeader';
 import FormInput from '@/components/forms/FormInput';
 import FormSelect from '@/components/forms/FormSelect';
 import FormTextarea from '@/components/forms/FormTextarea';
+import { DictationField } from '@bitbaum/chatkit/react';
 
 interface ShopFormData {
   name: string;
@@ -111,6 +112,7 @@ const MANDATORY_FIELDS = {
 export default function ShopOnboarding() {
   const router = useRouter();
   const [currentStep, setCurrentStep] = useState(1);
+  const [customService, setCustomService] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
   const [formData, setFormData] = useState<ShopFormData>({
@@ -199,6 +201,14 @@ export default function ShopOnboarding() {
         ? prev.specializations.filter((s) => s !== specialization)
         : [...prev.specializations, specialization],
     }));
+  };
+
+  const addCustomService = () => {
+    const value = customService.trim();
+    if (value && !formData.specializations.includes(value)) {
+      handleSpecializationToggle(value);
+      setCustomService('');
+    }
   };
 
   const handleSubmit = async () => {
@@ -554,34 +564,18 @@ export default function ShopOnboarding() {
                         Weitere Leistungen hinzufügen:
                       </h4>
                       <div className="flex gap-2">
-                        <input
-                          type="text"
-                          id="custom-service"
+                        <DictationField
+                          className="flex-1"
+                          ariaLabel="Weitere Leistung"
+                          multiline={false}
+                          value={customService}
+                          onValueChange={setCustomService}
+                          onSubmit={addCustomService}
                           placeholder="z.B. Spezialleistung, die Sie anbieten..."
-                          className="flex-1 px-3 py-3 bg-white border-2 border-gray-400 md:border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:outline-none text-sm placeholder-gray-500 sm:placeholder-gray-400"
-                          onKeyPress={(e) => {
-                            if (e.key === 'Enter') {
-                              e.preventDefault();
-                              const value = (e.target as HTMLInputElement).value.trim();
-                              if (value && !formData.specializations.includes(value)) {
-                                handleSpecializationToggle(value);
-                                (e.target as HTMLInputElement).value = '';
-                              }
-                            }
-                          }}
                         />
                         <button
                           type="button"
-                          onClick={() => {
-                            const input = document.getElementById(
-                              'custom-service',
-                            ) as HTMLInputElement;
-                            const value = input.value.trim();
-                            if (value && !formData.specializations.includes(value)) {
-                              handleSpecializationToggle(value);
-                              input.value = '';
-                            }
-                          }}
+                          onClick={addCustomService}
                           className="px-3 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors text-sm font-medium"
                         >
                           Hinzufügen

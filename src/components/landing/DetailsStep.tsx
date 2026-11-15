@@ -1,6 +1,7 @@
 'use client';
 
 import { ArrowRight, Camera, Lightbulb, Search } from 'lucide-react';
+import { DictationField } from '@bitbaum/chatkit/react';
 import { findRepairCategory } from '@/lib/constants/repair-categories';
 
 interface DetailsStepProps {
@@ -47,35 +48,31 @@ export default function DetailsStep({
 
       <div className="bg-surface rounded-card shadow-card border border-border p-6 sm:p-8">
         <div className="space-y-6 mb-8">
-          <div>
-            <label className="block text-sm font-medium text-text mb-2">
-              Was genau möchten Sie reparieren?
-            </label>
-            <input
-              type="text"
-              value={itemDescription}
-              onChange={(e) => onItemChange(e.target.value)}
-              placeholder={`z.B. ${category?.examples.join(', ') || 'Beschreiben Sie Ihren Gegenstand'}...`}
-              className="w-full px-4 py-3 border border-border rounded-btn bg-surface text-text focus:ring-2 focus:ring-brand focus:border-brand outline-none"
-            />
-          </div>
+          <DictationField
+            label="Was genau möchten Sie reparieren?"
+            multiline={false}
+            value={itemDescription}
+            onValueChange={onItemChange}
+            placeholder={`z.B. ${category?.examples.join(', ') || 'Beschreiben Sie Ihren Gegenstand'}...`}
+          />
 
-          <div>
-            <label className="block text-sm font-medium text-text mb-2">
-              Was ist das Problem? <span className="text-text-muted font-normal">(optional)</span>
-            </label>
-            <textarea
-              value={problemDescription}
-              onChange={(e) => onProblemChange(e.target.value)}
-              placeholder="z.B. Display ist gesprungen, Reissverschluss klemmt, macht komische Geräusche..."
-              rows={3}
-              className="w-full px-4 py-3 border border-border rounded-btn bg-surface text-text focus:ring-2 focus:ring-brand focus:border-brand outline-none"
-            />
-            <p className="text-xs text-text-muted mt-2 inline-flex items-center gap-1.5">
-              <Lightbulb className="h-3.5 w-3.5 text-action" />
-              Kein Problem, wenn Sie das nicht wissen – wir helfen Ihnen bei der Analyse!
-            </p>
-          </div>
+          <DictationField
+            label={
+              <>
+                Was ist das Problem? <span className="text-text-muted font-normal">(optional)</span>
+              </>
+            }
+            value={problemDescription}
+            onValueChange={onProblemChange}
+            placeholder="z.B. Display ist gesprungen, Reissverschluss klemmt, macht komische Geräusche..."
+            rows={3}
+            hint={
+              <span className="inline-flex items-center gap-1.5">
+                <Lightbulb className="h-3.5 w-3.5 text-action" />
+                Kein Problem, wenn Sie das nicht wissen – wir helfen Ihnen bei der Analyse!
+              </span>
+            }
+          />
 
           <div>
             <label className="block text-sm font-medium text-text mb-2">

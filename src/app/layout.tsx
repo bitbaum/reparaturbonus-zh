@@ -9,6 +9,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import AccountProvider from '@/components/providers/account-provider';
 import '@bitbaum/accountkit/styles.css';
+import '@bitbaum/chatkit/styles.css';
 import { SITE_NAME, SITE_URL } from '@/lib/constants/site';
 import { ROUTES } from '@/lib/constants/routes';
 import { getPublicPage } from '@/lib/constants/page-metadata';
