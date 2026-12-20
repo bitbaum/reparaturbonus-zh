@@ -7,7 +7,6 @@ import { useState, useEffect } from 'react';
 import { ROUTES } from '@/lib/constants/routes';
 import { CATEGORY_LABELS, SHOP_CATEGORIES } from '@/lib/constants/categories';
 import { CATEGORY_ICONS } from '@/lib/constants/category-icons';
-import Image from 'next/image';
 import { ChevronDownIcon } from '@heroicons/react/24/outline';
 import { Store } from 'lucide-react';
 
@@ -82,14 +81,11 @@ export default function Header() {
           {/* Logo */}
           <div className="flex items-center">
             <Link href={ROUTES.HOME} className="flex items-center group" onClick={closeMobileMenu}>
-              <Image
-                src="/logo/logo_main_light_transparent.png"
-                alt="Stadt Zürich Reparaturbonus"
-                width={scrolled ? 120 : 140}
-                height={scrolled ? 30 : 35}
-                className="transition-all duration-300 group-hover:opacity-80 object-contain w-28 sm:w-auto"
-                priority
-              />
+              {/* A word mark, not the city's arms: this is not a Stadt Zürich site. */}
+              <span className="flex flex-col leading-tight group-hover:opacity-80 transition-opacity">
+                <span className="font-bold text-brand-strong">Reparaturbonus Zürich</span>
+                <span className="text-xs text-gray-500">Inoffizieller Prototyp</span>
+              </span>
             </Link>
           </div>
 

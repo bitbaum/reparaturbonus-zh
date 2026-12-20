@@ -67,7 +67,7 @@ export default function OGImage() {
           Reparieren statt wegwerfen
         </div>
         <div style={{ marginTop: 28, fontSize: 32, lineHeight: 1.35, color: STONE, maxWidth: 900 }}>
-          Die beste Werkstatt in Zürich finden und CHF 100 Reparaturbonus der Stadt nutzen.
+          Werkstätten in Zürich finden. Inoffizieller Prototyp, kein Angebot der Stadt.
         </div>
       </div>
 

@@ -23,7 +23,7 @@ export default function Hero({ onStart }: HeroProps) {
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-pill bg-brand-soft text-brand-strong text-sm font-medium mb-6">
               <BadgeCheck className="h-4 w-4" />
-              Eine Initiative der Stadt Zürich
+              Inoffizieller Prototyp, kein Angebot der Stadt Zürich
             </div>
 
             <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-text mb-5 leading-tight">

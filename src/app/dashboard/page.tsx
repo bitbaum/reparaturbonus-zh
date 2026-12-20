@@ -104,6 +104,9 @@ export default function Dashboard() {
 
   return (
     <div className="bg-gray-50">
+      <p className="mb-4 rounded-lg bg-amber-50 px-4 py-2 text-sm text-amber-900">
+        Prototyp: Codes von dieser Seite sind nicht bei der Stadt Zürich einlösbar.
+      </p>
       <PageHeader title="Ihr Dashboard" subtitle={`Willkommen zurück, ${session?.user?.name}! 👋`}>
         <button
           onClick={() => router.push(ROUTES.SHOPS)}

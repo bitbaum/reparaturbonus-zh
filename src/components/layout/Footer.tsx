@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { ROUTES } from '@/lib/constants/routes';
-import Image from 'next/image';
 
 export default function Footer() {
   return (
@@ -14,13 +13,7 @@ export default function Footer() {
                 href={ROUTES.HOME}
                 className="inline-block group hover:opacity-80 transition-opacity duration-200"
               >
-                <Image
-                  src="/logo/logo_main_dark_transparent.png"
-                  alt="Stadt Zürich Reparaturbonus"
-                  width={200}
-                  height={50}
-                  className="object-contain"
-                />
+                <span className="text-lg font-bold">Reparaturbonus Zürich</span>
               </Link>
             </div>
             <p className="text-on-brand/80 mb-4">
@@ -28,7 +21,15 @@ export default function Footer() {
               Reparaturen statt Neukauf.
             </p>
             <p className="text-on-brand/60 text-sm">
-              Eine Initiative der Stadt Zürich für mehr Nachhaltigkeit.
+              Ein unabhängiger Prototyp, kein Angebot der Stadt Zürich. Hier ausgestellte Codes sind
+              nicht einlösbar. Das offizielle Programm:
+              <a
+                href="https://www.stadt-zuerich.ch/web/de/umwelt-und-energie/klima/kreislaufwirtschaft/reparaturfoerderung.html"
+                className="underline hover:text-on-brand"
+              >
+                Reparaturförderung der Stadt Zürich
+              </a>
+              .
             </p>
           </div>
 
@@ -81,26 +82,10 @@ export default function Footer() {
             <ul className="space-y-2">
               <li>
                 <a
-                  href="mailto:support@reparaturbonus-zh.ch"
+                  href="/how-it-works"
                   className="text-on-brand/80 hover:text-on-brand transition-colors duration-200"
                 >
-                  Kontakt
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-on-brand/80 hover:text-on-brand transition-colors duration-200"
-                >
-                  Häufige Fragen
-                </a>
-              </li>
-              <li>
-                <a
-                  href="#"
-                  className="text-on-brand/80 hover:text-on-brand transition-colors duration-200"
-                >
-                  Datenschutz
+                  So funktioniert es
                 </a>
               </li>
             </ul>
@@ -109,7 +94,7 @@ export default function Footer() {
 
         <div className="mt-8 pt-8 border-t border-on-brand/20">
           <p className="text-center text-on-brand/60 text-sm">
-            © 2025 Stadt Zürich. Alle Rechte vorbehalten.
+            © 2026 bitbaum. Prototyp, nicht von der Stadt Zürich betrieben.
           </p>
         </div>
       </div>
