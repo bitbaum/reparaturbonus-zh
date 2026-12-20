@@ -28,15 +28,6 @@ export const metadata: Metadata = {
     default: `${SITE_NAME} — ${getPublicPage(ROUTES.HOME).title}`,
     template: `%s | ${SITE_NAME}`,
   },
-  icons: {
-    icon: [
-      { url: '/logo/favicon.ico', sizes: 'any' },
-      { url: '/logo/favicon_16.png', type: 'image/png', sizes: '16x16' },
-      { url: '/logo/favicon_48.png', type: 'image/png', sizes: '48x48' },
-    ],
-    shortcut: '/logo/favicon.ico',
-    apple: '/logo/favicon_48.png',
-  },
 };
 
 export default function RootLayout({

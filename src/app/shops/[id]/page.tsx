@@ -20,6 +20,8 @@ export default function ShopProfilePage() {
   const [shop, setShop] = useState<Shop | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  // Set when the page fell back to the invented sample shops in lib/demo.
+  const [isSample, setIsSample] = useState(false);
 
   useEffect(() => {
     const fetchShop = async () => {
@@ -37,6 +39,7 @@ export default function ShopProfilePage() {
           const demoShop = getShop(params.id as string);
           if (demoShop) {
             setShop(demoShop);
+            setIsSample(true);
           } else {
             setError('Diese Werkstatt konnte nicht gefunden werden.');
           }
@@ -47,6 +50,7 @@ export default function ShopProfilePage() {
         const demoShop = getShop(params.id as string);
         if (demoShop) {
           setShop(demoShop);
+          setIsSample(true);
         } else {
           setError('Fehler beim Laden der Werkstatt-Daten.');
         }
@@ -103,6 +107,11 @@ export default function ShopProfilePage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
+      {isSample && (
+        <p className="bg-amber-50 px-4 py-2 text-center text-sm text-amber-900">
+          Beispieleintrag: Diese Werkstatt ist erfunden und dient nur zur Vorschau.
+        </p>
+      )}
       {/* Header */}
       <div className="bg-white shadow-sm border-b">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 lg:py-6">

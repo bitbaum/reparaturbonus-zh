@@ -291,6 +291,9 @@ export default function VerifyPage() {
                 Der Rabatt von {bonusCode && formatCurrency(bonusCode.amount)} wurde vom
                 Reparaturbetrag abgezogen.
               </p>
+              <p className="text-sm text-gray-500 mb-4">
+                Prototyp: Codes von dieser Seite sind nicht bei der Stadt Zürich einlösbar.
+              </p>
               <button
                 onClick={() => {
                   setCode('');

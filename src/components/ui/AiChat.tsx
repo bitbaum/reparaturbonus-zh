@@ -162,7 +162,7 @@ export default function RepairChat() {
         lowerMessage.includes('co2')
       ) {
         responseText =
-          'Reparieren ist super für die Umwelt! 🌱 Sie sparen damit durchschnittlich 70% der CO2-Emissionen einer Neuproduktion und vermeiden Abfall. Jede Reparatur ist ein Beitrag zum Umweltschutz!';
+          'Reparieren ist super für die Umwelt! 🌱 Sie sparen damit die Herstellung eines neuen Geräts und vermeiden Abfall. Jede Reparatur ist ein Beitrag zum Umweltschutz!';
       }
       // Default response
       else {

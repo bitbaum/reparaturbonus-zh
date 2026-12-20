@@ -48,7 +48,7 @@ async function generateAiResponse(message: string): Promise<string> {
     lowerMessage.includes('computer') ||
     lowerMessage.includes('pc')
   ) {
-    return 'Computer-Probleme können oft einfacher gelöst werden als gedacht! Häufige Ursachen sind verstaubte Lüfter, volle Festplatten oder veraltete Software. Eine professionelle Diagnose kostet meist nur CHF 50-80. Reparaturen sparen Ihnen oft 70% gegenüber einem Neukauf. Brauchen Sie Empfehlungen für Computer-Spezialisten?';
+    return 'Computer-Probleme können oft einfacher gelöst werden als gedacht! Häufige Ursachen sind verstaubte Lüfter, volle Festplatten oder veraltete Software. Eine professionelle Diagnose kostet meist nur CHF 50-80. Reparaturen sind oft deutlich günstiger als ein Neukauf. Brauchen Sie Empfehlungen für Computer-Spezialisten?';
   }
 
   // Clothing repair
@@ -115,7 +115,7 @@ async function generateAiResponse(message: string): Promise<string> {
     lowerMessage.includes('nachhaltig') ||
     lowerMessage.includes('co2')
   ) {
-    return 'Reparaturen sind super für die Umwelt! Sie sparen durchschnittlich 70% der CO2-Emissionen einer Neuproduktion und reduzieren Elektroschrott. Jede Reparatur bedeutet weniger Rohstoffverbrauch und weniger Abfall. Sie tun also gleich doppelt Gutes: für Ihren Geldbeutel und die Umwelt!';
+    return 'Reparaturen sind super für die Umwelt! Sie sparen die Herstellung eines neuen Geräts und reduzieren Elektroschrott. Jede Reparatur bedeutet weniger Rohstoffverbrauch und weniger Abfall. Sie tun also gleich doppelt Gutes: für Ihren Geldbeutel und die Umwelt!';
   }
 
   // Bonus/reward questions
@@ -148,7 +148,7 @@ async function generateAiResponse(message: string): Promise<string> {
 • Seit wann besteht das Problem?
 • Haben Sie schon etwas versucht?
 
-Mit diesen Informationen kann ich Ihnen die passendsten Werkstätten empfehlen und Tipps geben, wie Sie bis zu 70% sparen können!`;
+Mit diesen Informationen kann ich Ihnen die passendsten Werkstätten empfehlen und Tipps geben, wie Sie dabei sparen können!`;
 }
 
 async function getSuggestedShops(message: string) {

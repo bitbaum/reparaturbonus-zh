@@ -6,8 +6,6 @@ import {
   CurrencyEuroIcon,
   GlobeEuropeAfricaIcon,
   BuildingStorefrontIcon,
-  HeartIcon,
-  SparklesIcon,
   ShieldCheckIcon,
   ChatBubbleLeftRightIcon,
 } from '@heroicons/react/24/solid';
@@ -188,7 +186,7 @@ export default function WarumReparierenPage() {
             <div className="flex flex-wrap justify-center gap-4 text-sm animate-fade-in-delay-2">
               <div className="flex items-center bg-white/20 px-4 py-2 rounded-full hover:bg-white/30 transition-colors cursor-pointer">
                 <CheckCircleIcon className="w-4 h-4 mr-2" />
-                Bis zu 70% Kostenersparnis
+                Oft günstiger als neu
               </div>
               <div className="flex items-center bg-white/20 px-4 py-2 rounded-full hover:bg-white/30 transition-colors cursor-pointer">
                 <CheckCircleIcon className="w-4 h-4 mr-2" />
@@ -236,7 +234,7 @@ export default function WarumReparierenPage() {
             icon={BuildingStorefrontIcon}
             title="Lokale Wirtschaft stärken"
             description="Reparaturbetriebe schaffen lokale Arbeitsplätze und halten das Geld in der Region, statt es an grosse Konzerne zu überweisen."
-            example="In Zürich gibt es über 200 Reparaturbetriebe, die lokale Arbeitsplätze schaffen"
+            example="Jede Reparatur in einem Zürcher Betrieb bleibt als Arbeit in der Stadt"
             delay={300}
           />
         </div>
@@ -321,50 +319,8 @@ export default function WarumReparierenPage() {
                 <li>• Minimaler Energieverbrauch</li>
                 <li>• Lokale Wertschöpfung</li>
                 <li>• Verlängerte Produktnutzung</li>
-                <li>• Bis zu 90% weniger CO₂</li>
+                <li>• Kein neues Gerät herzustellen</li>
               </ul>
-            </div>
-          </div>
-        </div>
-
-        {/* Success Stories */}
-        <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-8 mb-16">
-          <h3 className="text-2xl font-bold text-gray-900 mb-8 text-center">
-            Erfolgsgeschichten aus Zürich
-          </h3>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-            <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
-                  <HeartIcon className="w-6 h-6 text-white" />
-                </div>
-                <div className="ml-4">
-                  <h4 className="font-semibold text-gray-900">Familie Müller</h4>
-                  <p className="text-gray-600 text-sm">Waschmaschine repariert</p>
-                </div>
-              </div>
-              <p className="text-gray-700 text-sm leading-relaxed">
-                &quot;Unsere 8 Jahre alte Waschmaschine war defekt. Statt CHF 1&apos;200 für eine
-                neue auszugeben, liessen wir sie für CHF 180 reparieren. Sie läuft jetzt seit 2
-                Jahren einwandfrei weiter.&quot;
-              </p>
-            </div>
-
-            <div className="bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow duration-300">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-indigo-500 rounded-full flex items-center justify-center">
-                  <SparklesIcon className="w-6 h-6 text-white" />
-                </div>
-                <div className="ml-4">
-                  <h4 className="font-semibold text-gray-900">Student Marco</h4>
-                  <p className="text-gray-600 text-sm">Laptop-Bildschirm repariert</p>
-                </div>
-              </div>
-              <p className="text-gray-700 text-sm leading-relaxed">
-                &quot;Als Student konnte ich mir keinen neuen Laptop leisten. Die Reparatur kostete
-                nur CHF 220 statt CHF 1&apos;500 für einen neuen. Perfekte Lösung!&quot;
-              </p>
             </div>
           </div>
         </div>
